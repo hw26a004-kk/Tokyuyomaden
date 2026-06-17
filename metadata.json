@@ -1,0 +1,6 @@
+{
+  "name": "siyou",
+  "description": "Action Game Specification Workspace",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
